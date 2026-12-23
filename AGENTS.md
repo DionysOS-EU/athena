@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This tool belongs to DionysOS, a European desktop system for people who leave Windows. It must also work alone.
+This tool belongs to DionysOS, a European desktop system for people who leave Windows. Its window uses the interface pieces of DionysOS (`import DionysOS`, in the main repository).
 
 - Rust with the standard library only. No crate, no `unsafe`, no telemetry, no network call that the README does not list.
 - The interface is a QML window (Qt 6.8, `import QtQuick`, `import QtQuick.Controls`), run by `qml6`. Argo has no QML: it writes an HTML page.
