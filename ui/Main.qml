@@ -84,7 +84,7 @@ ApplicationWindow {
             RowLayout {
                 spacing: 18
                 Layout.bottomMargin: 8
-                Image { source: "file:///usr/share/dionysos/icons/athena.svg"; sourceSize: Qt.size(68, 68) }
+                Kirigami.Icon { implicitWidth: 68; implicitHeight: 68; source: "dionysos-athena" }
                 Column {
                     Line { text: window.safe ? window.t.good : window.t.title; font { pixelSize: 30; weight: Font.Bold } }
                     Line { text: window.t.greek; color: Theme.dim }
