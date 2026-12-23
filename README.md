@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/DionysOS-EU/branding/main/icons/athena.svg" width="96" alt="">
+<img src="https://raw.githubusercontent.com/DionysOS-EU/branding/main/icons/athena.png" width="96" alt="">
 
 # Athena
 
